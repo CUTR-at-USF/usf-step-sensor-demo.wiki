@@ -4,6 +4,10 @@ This project demonstrates USF's step detection with orientation technology.
 
 This technology can be used by any Android app to keep track of movement indoors by tracking the number of steps and the orientation of those steps.  It is an improvement over other methods because it uses recognition of unlabeled "landmarks" to reset accumulated error.
 
+<img src="https://cloud.githubusercontent.com/assets/928045/6529429/a6a879aa-c3f6-11e4-9bfd-c4d45056f714.png" align=right />
+
+![USF Step Sensor Screenshot]()
+
 ### Build instructions
 
 Please see the [Readme](https://github.com/CUTR-at-USF/usf-step-sensor-demo#build-setup) for details on how to build this project in Android Studio.
