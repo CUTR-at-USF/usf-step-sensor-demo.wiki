@@ -1,3 +1,5 @@
+#USF Step Sensor Demo
+
 <img src="https://cloud.githubusercontent.com/assets/928045/6529429/a6a879aa-c3f6-11e4-9bfd-c4d45056f714.png" align=right />
 
 This project demonstrates USF's step detection with orientation technology.
